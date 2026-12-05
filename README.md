@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UstozAI
 
-## Getting Started
+UstozAI — o‘zbek, rus va ingliz tillarida ishlaydigan, matematika va ingliz tilini o‘rganish uchun offline-first demo platforma.
 
-First, run the development server:
+## Ishga tushirish
+
+Node.js o‘rnatilgan bo‘lishi kerak. Loyiha papkasida:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Brauzerda [http://localhost:3000](http://localhost:3000) manzilini oching. Til prefikslari: `/uz`, `/ru` va `/en`; asosiy manzil avtomatik ravishda o‘zbek tiliga yo‘naltiradi.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo imkoniyatlari
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Darslar, testlar va yakunlash uchun XP.
+- O‘quv profili, dars jarayoni, test natijalari va XP IndexedDB’da saqlanadi.
+- AI Ustoz javoblari lokal bilimlar bazasidan olinadi; server yoki tashqi AI xizmatiga ulanmaydi. Suhbat brauzerning localStorage xotirasida saqlanadi.
+- Til va yorug‘/qorong‘i mavzu almashtirgichlari mavjud.
 
-## Learn More
+Production build va typecheck:
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run typecheck
+npm run build
+```
+# ustoz-ai
