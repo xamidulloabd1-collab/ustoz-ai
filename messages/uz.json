@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "dashboard": "Kabinet",
+    "subjects": "Fanlar",
+    "tutor": "AI Ustoz"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi. Qayta urinib ko‘ring.",
+    "startLearning": "O‘qishni boshlash",
+    "backToSubjects": "Fanlarga qaytish",
+    "dashboardLink": "Kabinetga o‘tish",
+    "localeLabel": "Til",
+    "switchToLight": "Yorug‘ rejimga o‘tish",
+    "switchToDark": "Qorong‘i rejimga o‘tish",
+    "offlineTitle": "Bu bo‘lim demo versiyada mavjud emas",
+    "offlineDescription": "Hozircha darslar, o‘quv kabineti va AI Ustozdan foydalanishingiz mumkin."
+  },
+  "landing": {
+    "eyebrow": "Har kuni oz-ozdan — katta natijalarga",
+    "heroTitle": "Bilim sari ishonch bilan qadam qo‘ying",
+    "heroDesc": "UstozAI sizga matematika va ingliz tilini o‘z sur’atingizda o‘rganishga yordam beradi. Darslar, mashqlar va AI Ustoz — barchasi bir joyda.",
+    "ctaPrimary": "Bepul o‘rganishni boshlash",
+    "ctaSecondary": "AI Ustoz bilan suhbat",
+    "featureLessons": "Qisqa va tushunarli darslar",
+    "featureLessonsDesc": "Mavzularni bosqichma-bosqich o‘rganing.",
+    "featureProgress": "Shaxsiy rivojlanish",
+    "featureProgressDesc": "XP va bajarilgan darslaringizni kuzating.",
+    "featureTutor": "Doimiy yordam",
+    "featureTutorDesc": "Savollaringizga demo AI Ustozdan javob oling."
+  },
+  "dashboard": {
+    "title": "O‘quv kabineti",
+    "subtitle": "Bugungi kichik qadam — ertangi katta yutuq.",
+    "totalXp": "Jami XP",
+    "level": "Daraja",
+    "lessonsDone": "Tugatilgan darslar",
+    "nextLevel": "Keyingi darajagacha",
+    "quickStart": "Davom eting",
+    "quickStartDesc": "Yangi dars tanlang va bilimlaringizni mustahkamlang.",
+    "openSubjects": "Fanlarni ko‘rish",
+    "greeting": "Xush kelibsiz!"
+  },
+  "subjects": {
+    "title": "Fanlar",
+    "subtitle": "O‘rganmoqchi bo‘lgan faningizni tanlang.",
+    "math": "Matematika",
+    "mathDesc": "Hisoblash, kasrlar va kundalik masalalar.",
+    "english": "Ingliz tili",
+    "englishDesc": "Ingliz tilining asoslari va kundalik muloqot.",
+    "lessonsCount": "{count, plural, one {# dars} other {# ta dars}}",
+    "openLesson": "Darsni ochish"
+  },
+  "lesson": {
+    "lesson": "Dars",
+    "read": "Darsni o‘rganing",
+    "check": "Bilimingizni tekshiring",
+    "question": "Savol",
+    "submit": "Javobni tekshirish",
+    "correct": "To‘g‘ri! {xp} XP qo‘shildi.",
+    "incorrect": "Hali to‘g‘ri emas. Darsni qayta ko‘rib, yana urinib ko‘ring.",
+    "alreadyCompleted": "Bu dars uchun XP avval olingan. Ajoyib!",
+    "completed": "Dars yakunlandi",
+    "chooseAnswer": "Davom etish uchun javob tanlang.",
+    "example": "Misol",
+    "xpReward": "Mukofot: {xp} XP",
+    "lessonNotFound": "Dars topilmadi."
+  },
+  "tutor": {
+    "title": "AI Ustoz",
+    "subtitle": "Matematika yoki ingliz tili bo‘yicha savol bering.",
+    "welcome": "Salom! Men demo AI Ustozman. Matematika yoki ingliz tilidan savol bering.",
+    "placeholder": "Savolingizni yozing...",
+    "send": "Yuborish",
+    "clear": "Suhbatni tozalash",
+    "empty": "Suhbat hali boshlanmadi.",
+    "localNotice": "Javoblar mahalliy bilimlar bazasidan olinadi — server yoki tashqi AI xizmatiga ulanilmagan.",
+    "storageError": "Suhbatni brauzer xotirasiga saqlab bo‘lmadi."
+  }
+}

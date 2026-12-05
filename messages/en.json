@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "subjects": "Subjects",
+    "tutor": "AI Tutor"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "startLearning": "Start learning",
+    "backToSubjects": "Back to subjects",
+    "dashboardLink": "Open dashboard",
+    "localeLabel": "Language",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "offlineTitle": "This section is not available in the demo",
+    "offlineDescription": "For now, you can use lessons, your learning dashboard, and the AI Tutor."
+  },
+  "landing": {
+    "eyebrow": "A little progress every day adds up",
+    "heroTitle": "Take your next step toward knowledge",
+    "heroDesc": "UstozAI helps you learn mathematics and English at your own pace. Lessons, practice, and an AI Tutor — all in one place.",
+    "ctaPrimary": "Start learning for free",
+    "ctaSecondary": "Ask the AI Tutor",
+    "featureLessons": "Clear, bite-sized lessons",
+    "featureLessonsDesc": "Learn each topic one step at a time.",
+    "featureProgress": "Personal progress",
+    "featureProgressDesc": "Keep track of your XP and completed lessons.",
+    "featureTutor": "Help when you need it",
+    "featureTutorDesc": "Get answers from the demo AI Tutor."
+  },
+  "dashboard": {
+    "title": "Learning dashboard",
+    "subtitle": "A small step today leads to a big win tomorrow.",
+    "totalXp": "Total XP",
+    "level": "Level",
+    "lessonsDone": "Lessons completed",
+    "nextLevel": "Until next level",
+    "quickStart": "Keep learning",
+    "quickStartDesc": "Choose a lesson and strengthen your knowledge.",
+    "openSubjects": "Browse subjects",
+    "greeting": "Welcome back!"
+  },
+  "subjects": {
+    "title": "Subjects",
+    "subtitle": "Choose a subject you would like to study.",
+    "math": "Mathematics",
+    "mathDesc": "Arithmetic, fractions, and real-world problems.",
+    "english": "English",
+    "englishDesc": "English fundamentals and everyday communication.",
+    "lessonsCount": "{count, plural, one {# lesson} other {# lessons}}",
+    "openLesson": "Open lesson"
+  },
+  "lesson": {
+    "lesson": "Lesson",
+    "read": "Study the lesson",
+    "check": "Check your understanding",
+    "question": "Question",
+    "submit": "Check answer",
+    "correct": "Correct! You earned {xp} XP.",
+    "incorrect": "Not quite. Review the lesson and try again.",
+    "alreadyCompleted": "XP for this lesson was already earned. Great job!",
+    "completed": "Lesson completed",
+    "chooseAnswer": "Choose an answer to continue.",
+    "example": "Example",
+    "xpReward": "Reward: {xp} XP",
+    "lessonNotFound": "Lesson not found."
+  },
+  "tutor": {
+    "title": "AI Tutor",
+    "subtitle": "Ask a question about mathematics or English.",
+    "welcome": "Hi! I’m the demo AI Tutor. Ask me something about mathematics or English.",
+    "placeholder": "Type your question...",
+    "send": "Send",
+    "clear": "Clear chat",
+    "empty": "Your conversation has not started yet.",
+    "localNotice": "Answers come from a local knowledge base — no server or external AI service is connected.",
+    "storageError": "The conversation could not be saved to browser storage."
+  }
+}
